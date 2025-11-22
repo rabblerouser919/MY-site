@@ -1,0 +1,6 @@
+YAML
+title: "Dawad Norville"
+description: "Entrepreneur • Advocate • Innovator"
+baseurl: ""
+url: "http://yourdomain.com"
+theme: none   # we’ll use custom layouts instead of a prebuilt theme
