@@ -1,0 +1,90 @@
+assests/css/style.css
+
+CSS
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0a0a0a;
+  color: #f0f0f0;
+  margin: 0;
+}
+
+.site-header {
+  background: #111;
+  display: flex;
+  justify-content: space-between;
+  padding: 1em 2em;
+}
+
+.site-header .logo {
+  font-weight: bold;
+  color: gold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1em;
+}
+
+nav a {
+  color: #0ff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: gold;
+}
+
+.hero {
+  text-align: center;
+  padding: 5em 2em;
+  background: linear-gradient(135deg, #0ff, #111);
+}
+
+.hero h1 {
+  font-size: 3em;
+  margin-bottom: 0.5em;
+}
+
+.tagline {
+  font-size: 1.2em;
+  margin-bottom: 1.5em;
+}
+
+.btn {
+  background: gold;
+  color: #111;
+  padding: 0.8em 1.5em;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #0ff;
+  color: #111;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.contact-form input, .contact-form textarea {
+  padding: 0.8em;
+  border: none;
+  border-radius: 5px;
+}
+
+.contact-form button {
+  background: #0ff;
+  color: #111;
+  padding: 1em;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
